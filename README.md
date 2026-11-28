@@ -18,7 +18,11 @@
 </p>
 
 <p align="center">
-  ⚡ <b>&lt; 1 ms lookups</b> &nbsp;•&nbsp; ⚡ <b>3,000+ files in &lt; 500 ms</b> &nbsp;•&nbsp; ⚡ <b>109× faster than JVM parsers</b>
+  ⚡ <b>&lt; 1 ms lookups</b> &nbsp;•&nbsp; ⚡ <b>4,400 Kotlin files indexed in 0.5 s</b> &nbsp;•&nbsp; ⚡ <b>No JVM, no language server</b>
+</p>
+
+<p align="center">
+  <sub>Indexer benchmark, headless, Apple M3 Pro, Kotlin Jump 1.46.2: Element X Android (4,406 .kt + 280 .kts files, 43,543 symbols) cold-indexes in 501 ms, median of 5 runs. About 7,000 files per second. Editor startup and file discovery by VS Code are not included.</sub>
 </p>
 
 <p align="center">

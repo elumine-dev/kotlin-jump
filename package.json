@@ -1889,7 +1889,7 @@
           {
             "id": "welcome",
             "title": "Navigate Kotlin instantly",
-            "description": "Kotlin Jump indexes your entire project in milliseconds. The parser is **109× faster** than any JVM or tree-sitter alternative. No setup, no waiting.",
+            "description": "Kotlin Jump's indexer parses about **7,000 Kotlin files per second**, and go-to-definition answers in under 1 ms. No JVM, no setup, no waiting.",
             "media": {
               "image": "assets/demos/welcome.webp",
               "altText": "Kotlin Jump in action"
